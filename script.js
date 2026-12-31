@@ -13,7 +13,7 @@ nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Replace this placeholder with the business's real WhatsApp number, including country code.
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_NUMBER = '27734657775';
 document.getElementById('quote-form')?.addEventListener('submit', event => {
   event.preventDefault();
   if (!WHATSAPP_NUMBER) {
